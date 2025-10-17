@@ -69,13 +69,16 @@
 		0571A6F12E9FFB7B00435694 /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
 		0571A6F22E9FFB7B00435694 /* Release - ccache.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Release - ccache.xcconfig"; sourceTree = "<group>"; };
 		0571A6F32E9FFB7B00435694 /* Release - Library.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Release - Library.xcconfig"; sourceTree = "<group>"; };
-		05CFE2622E9FB00500270F51 /* hash */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = hash; sourceTree = BUILT_PRODUCTS_DIR; };
+		0571A7902EA270CF00435694 /* CODE_OF_CONDUCT.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CODE_OF_CONDUCT.md; sourceTree = "<group>"; };
+		0571A7912EA270CF00435694 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		0571A7922EA270CF00435694 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		05CFE2622E9FB00500270F51 /* hash-file */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "hash-file"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		05CFE2642E9FB00500270F51 /* hash */ = {
+		05CFE2642E9FB00500270F51 /* hash-file */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = hash;
+			path = "hash-file";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -221,8 +224,11 @@
 		05CFE2592E9FB00500270F51 = {
 			isa = PBXGroup;
 			children = (
+				0571A7922EA270CF00435694 /* README.md */,
+				0571A7912EA270CF00435694 /* LICENSE */,
+				0571A7902EA270CF00435694 /* CODE_OF_CONDUCT.md */,
 				0571A6F42E9FFB7B00435694 /* xcconfig */,
-				05CFE2642E9FB00500270F51 /* hash */,
+				05CFE2642E9FB00500270F51 /* hash-file */,
 				05CFE2632E9FB00500270F51 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -230,7 +236,7 @@
 		05CFE2632E9FB00500270F51 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				05CFE2622E9FB00500270F51 /* hash */,
+				05CFE2622E9FB00500270F51 /* hash-file */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -238,9 +244,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		05CFE2612E9FB00500270F51 /* hash */ = {
+		05CFE2612E9FB00500270F51 /* hash-file */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 05CFE2692E9FB00500270F51 /* Build configuration list for PBXNativeTarget "hash" */;
+			buildConfigurationList = 05CFE2692E9FB00500270F51 /* Build configuration list for PBXNativeTarget "hash-file" */;
 			buildPhases = (
 				05CFE25E2E9FB00500270F51 /* Sources */,
 				05CFE25F2E9FB00500270F51 /* Frameworks */,
@@ -251,14 +257,14 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				05CFE2642E9FB00500270F51 /* hash */,
+				05CFE2642E9FB00500270F51 /* hash-file */,
 			);
-			name = hash;
+			name = "hash-file";
 			packageProductDependencies = (
 				0571A77B2EA2686100435694 /* ArgumentParser */,
 			);
 			productName = "purge-disk";
-			productReference = 05CFE2622E9FB00500270F51 /* hash */;
+			productReference = 05CFE2622E9FB00500270F51 /* hash-file */;
 			productType = "com.apple.product-type.tool";
 		};
 /* End PBXNativeTarget section */
@@ -276,7 +282,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 05CFE25D2E9FB00500270F51 /* Build configuration list for PBXProject "hash" */;
+			buildConfigurationList = 05CFE25D2E9FB00500270F51 /* Build configuration list for PBXProject "hash-file" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -293,7 +299,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				05CFE2612E9FB00500270F51 /* hash */,
+				05CFE2612E9FB00500270F51 /* hash-file */,
 			);
 		};
 /* End PBXProject section */
@@ -342,7 +348,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		05CFE25D2E9FB00500270F51 /* Build configuration list for PBXProject "hash" */ = {
+		05CFE25D2E9FB00500270F51 /* Build configuration list for PBXProject "hash-file" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				05CFE2672E9FB00500270F51 /* Debug */,
@@ -351,7 +357,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		05CFE2692E9FB00500270F51 /* Build configuration list for PBXNativeTarget "hash" */ = {
+		05CFE2692E9FB00500270F51 /* Build configuration list for PBXNativeTarget "hash-file" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				05CFE26A2E9FB00500270F51 /* Debug */,

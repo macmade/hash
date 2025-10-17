@@ -1,8 +1,8 @@
-hash
-====
+hash-file
+=========
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/macmade/hash/ci-mac.yaml?label=macOS&logo=apple)](https://github.com/macmade/hash/actions/workflows/ci-mac.yaml)
-[![Issues](http://img.shields.io/github/issues/macmade/hash.svg?logo=github)](https://github.com/macmade/hash/issues)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/macmade/hash-file/ci-mac.yaml?label=macOS&logo=apple)](https://github.com/macmade/hash-file/actions/workflows/ci-mac.yaml)
+[![Issues](http://img.shields.io/github/issues/macmade/hash-file.svg?logo=github)](https://github.com/macmade/hash-file/issues)
 ![Status](https://img.shields.io/badge/status-active-brightgreen.svg?logo=git)
 ![License](https://img.shields.io/badge/license-mit-brightgreen.svg?logo=open-source-initiative)  
 [![Contact](https://img.shields.io/badge/follow-@macmade-blue.svg?logo=twitter&style=social)](https://twitter.com/macmade)
@@ -15,7 +15,7 @@ Command line tool for macOS to easily create hashes from files.
 ### Installation
 
 ```bash
-brew install macmade/tap/hash
+brew install macmade/tap/hash-file
 ```
 
 License

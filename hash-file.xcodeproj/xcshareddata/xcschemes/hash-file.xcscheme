@@ -16,9 +16,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "05CFE2612E9FB00500270F51"
-               BuildableName = "hash"
-               BlueprintName = "hash"
-               ReferencedContainer = "container:hash.xcodeproj">
+               BuildableName = "hash-file"
+               BlueprintName = "hash-file"
+               ReferencedContainer = "container:hash-file.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -46,9 +46,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "05CFE2612E9FB00500270F51"
-            BuildableName = "hash"
-            BlueprintName = "hash"
-            ReferencedContainer = "container:hash.xcodeproj">
+            BuildableName = "hash-file"
+            BlueprintName = "hash-file"
+            ReferencedContainer = "container:hash-file.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <CommandLineArguments>
@@ -73,9 +73,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "05CFE2612E9FB00500270F51"
-            BuildableName = "hash"
-            BlueprintName = "hash"
-            ReferencedContainer = "container:hash.xcodeproj">
+            BuildableName = "hash-file"
+            BlueprintName = "hash-file"
+            ReferencedContainer = "container:hash-file.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

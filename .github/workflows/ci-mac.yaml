@@ -6,8 +6,8 @@ jobs:
         strategy:
             matrix:
                 run-config:
-                    - { scheme: 'hash', configuration: 'Debug',   project: 'hash.xcodeproj', build: 1, analyze: 1, test: 0, info: 1, destination: 'platform=macOS' }
-                    - { scheme: 'hash', configuration: 'Release', project: 'hash.xcodeproj', build: 1, analyze: 1, test: 0, info: 1, destination: 'platform=macOS' }
+                    - { scheme: 'hash-file', configuration: 'Debug',   project: 'hash-file.xcodeproj', build: 1, analyze: 1, test: 0, info: 1, destination: 'platform=macOS' }
+                    - { scheme: 'hash-file', configuration: 'Release', project: 'hash-file.xcodeproj', build: 1, analyze: 1, test: 0, info: 1, destination: 'platform=macOS' }
         steps:
             
             - uses: actions/checkout@v1
